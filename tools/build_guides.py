@@ -55,7 +55,7 @@ for g in G:
 <main class="wrap"><h1>{e(g["title"])}</h1><div class="meta">{e(g["title_zh"])} · {fmt(g["date"])}</div><p class="lead">{e(g["summary"])}</p>
 <div class="slides">{slides}</div><div class="hint">Swipe for more →</div>
 {secs}
-<div class="cta"><h2>Want a plan like this for your whole trip?</h2><p>I'm Kev, a Singaporean dad. Tell me your dates and who's coming, and I'll plan your days around you. English and 中文.</p><div class="row"><a class="btn" href="{SITE}/#plan-form">Plan my trip</a><a class="btn ghost" href="{g["instagram"]}" target="_blank" rel="noopener">See this post on Instagram</a></div></div>
+<div class="cta"><h2>Want a plan like this for your whole trip?</h2><p>I'm Kev, a Singapore local. Tell me your dates and who's coming, and I'll plan your days around you. English and 中文.</p><div class="row"><a class="btn" href="{SITE}/#plan-form">Plan my trip</a><a class="btn ghost" href="{g["instagram"]}" target="_blank" rel="noopener">See this post on Instagram</a></div></div>
 {('<div class="more"><b>More local guides</b>' + others + '</div>') if others else ''}
 {f'<p class="credit">{e(g["credits"])}</p>' if g["credits"] else ''}
 </main><footer><div class="wrap">Pocket Local Singapore · 口袋本地通 · <a href="{SITE}/">pocketlocalsg.com</a></div></footer></body></html>'''

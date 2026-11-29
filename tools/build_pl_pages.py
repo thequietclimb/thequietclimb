@@ -265,7 +265,7 @@ check = f'''<h1>{t("Itinerary Check — S$29", "行程检查 — S$29")}</h1>
 {CONTACT}'''
 
 PAGES = [
-    ('about', 'About Kev, founder', "Why a Singaporean dad who world-schooled his kids started Pocket Local, and how he plans your Singapore trip.", about),
+    ('about', 'About Kev, founder', "Why a Singaporean who world-schooled his kids started Pocket Local, and how he plans your Singapore trip.", about),
     ('privacy', 'Privacy policy', 'How Pocket Local Singapore collects, uses and protects your personal information.', privacy),
     ('terms', 'Terms of service', 'The terms for Pocket Local Singapore trip plans and Itinerary Checks.', terms),
     ('check', 'Itinerary Check S$29', 'Already planned your Singapore trip? A local checks your itinerary for S$29, back within 24 hours, plus a 20-minute call.', check),
