@@ -123,14 +123,14 @@ privacy = f'''<h1>{t("Privacy policy", "隐私政策")}</h1>
      ("Flight details if you choose an airport welcome.", "如选择机场迎接，你的航班资料。"),
      ("Payment records (amount, date, payer name). Payments are processed by PayPal; we never see or store your full card details.", "付款记录（金额、日期、付款人姓名）。付款由 PayPal 处理，我们不会看到或储存你的完整银行卡资料。"))}
 {H("How the trip form works", "行程表格如何运作")}
-{P("The form on our website doesn't store anything on our servers. When you press send, it opens WhatsApp on your device with your answers filled in, and nothing is sent until you press send in WhatsApp. WhatsApp's own privacy policy applies to that chat.", "网站上的表格不会把资料存到我们的服务器。按下发送后，会在你的设备上打开 WhatsApp 并填好你的答案；在你于 WhatsApp 按发送之前，不会传送任何资料。该对话适用 WhatsApp 自身的隐私政策。")}
+{P("When you press send, two things happen: a copy of your answers is emailed to us (through Web3Forms, a form-delivery service) so we can reply even if the chat doesn't go through, and WhatsApp opens on your device with your answers filled in. We use your answers only to reply about your trip.", "按下发送后会发生两件事：你的答案会通过表格传送服务 Web3Forms 以电邮发送给我们，即使 WhatsApp 对话没有发出，我们也能回复你；同时会在你的设备上打开 WhatsApp 并填好你的答案。我们只会用这些资料回复你的行程咨询。")}
 {H("Why we use it", "使用目的")}
 {UL(("To plan your trip, talk to you about it and send you your plan.", "规划你的行程、与你沟通并发送行程。"),
      ("To meet you at the airport, if your plan includes it.", "如方案包含机场迎接，用于接机。"),
      ("To take payment and keep records we're required to keep.", "收款及保存法律要求的记录。"),
      ("To send you travel tips or offers, only if you ask to receive them. You can stop at any time.", "仅在你要求时，发送旅行贴士或优惠。你可以随时取消。"))}
 {H("Who we share it with", "与谁分享")}
-{P("We don't sell your personal information. We only share what's needed with the services we use to run Pocket Local: WhatsApp (messages), Google (email and documents for your plan) and PayPal (payments). We won't share your details with shops, hotels or attractions.", "我们不会出售你的个人资料。只会把必要的资料提供给我们运营所用的服务：WhatsApp（讯息）、Google（电邮及行程文件）和 PayPal（付款）。我们不会把你的资料分享给商家、酒店或景点。")}
+{P("We don't sell your personal information. We only share what's needed with the services we use to run Pocket Local: WhatsApp (messages), Web3Forms (delivering website form answers to our email), Google (email and documents for your plan) and PayPal (payments). We won't share your details with shops, hotels or attractions.", "我们不会出售你的个人资料。只会把必要的资料提供给我们运营所用的服务：WhatsApp（讯息）、Web3Forms（把网站表格答案传送到我们的电邮）、Google（电邮及行程文件）和 PayPal（付款）。我们不会把你的资料分享给商家、酒店或景点。")}
 {H("Photos and reviews", "照片与评价")}
 {P("We will only post your photos, videos or review with your clear permission, and you can ask us to take them down at any time.", "只有在你明确同意后，我们才会发布你的照片、视频或评价，你也可以随时要求删除。")}
 {H("How long we keep it", "保存期限")}
