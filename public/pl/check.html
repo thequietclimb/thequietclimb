@@ -77,6 +77,7 @@ document.addEventListener('submit',function(ev){var id=ev.target&&ev.target.id;i
 <h2 id="send"><span data-en>Paid? Send me your trip</span><span data-zh>已付款？把行程发给我</span></h2>
 <form id="checkform" class="box">
 <label><span data-en>Name on your PayPal payment</span><span data-zh>PayPal 付款人姓名</span><input name="name" required></label>
+<label><span data-en>Your email or WhatsApp number</span><span data-zh>你的电邮或 WhatsApp 号码</span><input name="contact" required></label>
 <label><span data-en>Country you live in</span><span data-zh>你居住的国家</span><input name="country" required></label>
 <label><span data-en>Travel dates</span><span data-zh>旅行日期</span><input name="dates" placeholder="12–16 Jan 2027" required></label>
 <label><span data-en>Travellers (adults, children and ages)</span><span data-zh>同行人员（大人、孩子及年龄）</span><input name="who" placeholder="2 adults, 2 kids (6, 9)" required></label>
@@ -84,7 +85,7 @@ document.addEventListener('submit',function(ev){var id=ev.target&&ev.target.id;i
 <label><span data-en>Paste your itinerary (or attach the file in WhatsApp after this opens)</span><span data-zh>贴上你的行程（或在打开 WhatsApp 后附上文件）</span><textarea name="plan" rows="7"></textarea></label>
 <button class="btn" type="submit"><span data-en>Send via WhatsApp</span><span data-zh>通过 WhatsApp 发送</span></button>
 </form>
-<script>document.getElementById('checkform').addEventListener('submit',function(e){e.preventDefault();var f=e.target,v=function(n){return (f[n].value||'').trim()};var m=['Hi Kev! I paid for the S$29 Itinerary Check.','Payment name: '+v('name'),'Country: '+v('country'),'Dates: '+v('dates'),'Travellers: '+v('who'),'Call time zone: '+v('tz'),'Itinerary:',v('plan')||'(attaching it here)'].join('\n');window.open('https://wa.me/6582756686?text='+encodeURIComponent(m),'_blank')});</script>
+<script>document.getElementById('checkform').addEventListener('submit',function(e){e.preventDefault();var f=e.target,v=function(n){return (f[n].value||'').trim()};var m=['Hi Kev! I paid for the S$29 Itinerary Check.','Payment name: '+v('name'),'Contact: '+v('contact'),'Country: '+v('country'),'Dates: '+v('dates'),'Travellers: '+v('who'),'Call time zone: '+v('tz'),'Itinerary:',v('plan')||'(attaching it here)'].join('\n');window.open('https://wa.me/6582756686?text='+encodeURIComponent(m),'_blank')});</script>
 <h2><span data-en>Good to know</span><span data-zh>注意事项</span></h2>
 <ul><li><span data-en>Planning advice only. You book and pay attractions, restaurants and other providers directly. No commissions.</span><span data-zh>只提供规划建议。景点、餐厅和其他服务由你直接预订和付款。我们不收任何佣金。</span></li><li><span data-en>Full refund if you cancel before I start checking. See the <a href="/refunds">refund policy</a>.</span><span data-zh>在我开始检查前取消，可全额退款。请参阅<a href="/refunds">退款政策</a>。</span></li><li><span data-en>Prices are in Singapore dollars.</span><span data-zh>价格以新元计。</span></li></ul>
 <div class="actions"><a class="btn" href="https://www.paypal.com/ncp/payment/NCU8WPGLESDBE" target="_blank" rel="noopener"><span data-en>Pay S$29 with PayPal or card</span><span data-zh>用 PayPal 或银行卡付款 S$29</span></a><a class="btn ghost" href="https://wa.me/6582756686?text=Hi%20Kev%2C%20I%27d%20like%20an%20Itinerary%20Check%20(S%2429)." target="_blank" rel="noopener"><span data-en>Ask me first on WhatsApp</span><span data-zh>先在 WhatsApp 问问</span></a></div>

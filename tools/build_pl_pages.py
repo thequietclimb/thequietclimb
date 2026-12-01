@@ -203,6 +203,7 @@ CHECK_BTNS = f'''<div class="actions"><a class="btn" href="{PAYPAL}" target="_bl
 CHECK_FORM = """<h2 id="send">""" + t("Paid? Send me your trip", "已付款？把行程发给我") + """</h2>
 <form id="checkform" class="box">
 <label>""" + t("Name on your PayPal payment", "PayPal 付款人姓名") + """<input name="name" required></label>
+<label>""" + t("Your email or WhatsApp number", "你的电邮或 WhatsApp 号码") + """<input name="contact" required></label>
 <label>""" + t("Country you live in", "你居住的国家") + """<input name="country" required></label>
 <label>""" + t("Travel dates", "旅行日期") + """<input name="dates" placeholder="12–16 Jan 2027" required></label>
 <label>""" + t("Travellers (adults, children and ages)", "同行人员（大人、孩子及年龄）") + """<input name="who" placeholder="2 adults, 2 kids (6, 9)" required></label>
@@ -210,7 +211,7 @@ CHECK_FORM = """<h2 id="send">""" + t("Paid? Send me your trip", "已付款？�
 <label>""" + t("Paste your itinerary (or attach the file in WhatsApp after this opens)", "贴上你的行程（或在打开 WhatsApp 后附上文件）") + """<textarea name="plan" rows="7"></textarea></label>
 <button class="btn" type="submit">""" + t("Send via WhatsApp", "通过 WhatsApp 发送") + """</button>
 </form>
-<script>document.getElementById('checkform').addEventListener('submit',function(e){e.preventDefault();var f=e.target,v=function(n){return (f[n].value||'').trim()};var m=['Hi Kev! I paid for the S$29 Itinerary Check.','Payment name: '+v('name'),'Country: '+v('country'),'Dates: '+v('dates'),'Travellers: '+v('who'),'Call time zone: '+v('tz'),'Itinerary:',v('plan')||'(attaching it here)'].join('\\n');window.open('https://wa.me/6582756686?text='+encodeURIComponent(m),'_blank')});</script>"""
+<script>document.getElementById('checkform').addEventListener('submit',function(e){e.preventDefault();var f=e.target,v=function(n){return (f[n].value||'').trim()};var m=['Hi Kev! I paid for the S$29 Itinerary Check.','Payment name: '+v('name'),'Contact: '+v('contact'),'Country: '+v('country'),'Dates: '+v('dates'),'Travellers: '+v('who'),'Call time zone: '+v('tz'),'Itinerary:',v('plan')||'(attaching it here)'].join('\\n');window.open('https://wa.me/6582756686?text='+encodeURIComponent(m),'_blank')});</script>"""
 
 SAMPLE = f"""<h2 id="sample">{t("What you get back: a sample", "你会收到什么：示例")}</h2>
 <div class="box"><p class="meta" style="margin-bottom:10px">{t("Made-up example, not a real customer's plan.", "虚构示例，并非真实客户的行程。")}</p>
