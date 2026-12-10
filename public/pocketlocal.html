@@ -240,7 +240,7 @@ document.addEventListener('submit',function(ev){var f=ev.target,id=f&&f.id;if(id
   <div class="hero">
     <div class="wrap">
       <div>
-        <div class="pilot-badge pilot-only"><span data-en>Pilot offer: 1 family free · ends 30 Nov 2026</span><span data-zh>试点优惠：1个家庭免费 · 2026年11月30日截止</span></div>
+        <a class="pilot-badge" href="/check" style="text-decoration:none"><span data-en>Itinerary Check S$29 · back within 24 hours</span><span data-zh>行程检查 S$29 · 24小时内回复</span></a>
         <div class="eyebrow"><span data-en>Singapore trip planning · English & 中文</span><span data-zh>新加坡行程规划 · 中文 & English</span></div>
         <h1><span data-en>See Singapore beyond the usual <em>tourist spots.</em></span><span data-zh>带你看见<em>游客错过的</em>新加坡。</span></h1>
         <p class="sub"><span data-en>A day-by-day plan built around you by a local: the food, the neighbourhoods and the easy routes most visitors miss. You explore free-and-easy. I make sure it all fits together.</span><span data-zh>由本地人为你量身定制每日行程：大多数游客错过的美食、街区和轻松路线。你自由行，我负责把一切安排得刚刚好。</span></p>
@@ -439,10 +439,7 @@ document.addEventListener('submit',function(ev){var f=ev.target,id=f&&f.id;if(id
         <p class="note" style="margin-top:12px"><span data-en>What to send, how to pay and what happens next: see the <a href="/check">Itinerary Check page</a>.</span><span data-zh>要发什么、怎么付款、之后怎么进行：请看<a href="/check">行程检查页面</a>。</span></p>
       </div>
 
-      <div class="pilot pilot-only">
-        <div><b><span data-en>Pilot offer: 1 family free · ends 30 Nov 2026</span><span data-zh>试点优惠：1个家庭免费 · 11月30日截止</span></b><br><span style="opacity:.85;font-size:15px"><span data-en>Plan + Welcome for one family, free. In return: an honest review, a few photos, and OK to film the airport welcome.</span><span data-zh>一个家庭免费享有"规划 + 机场迎接"。只需：真实评价、几张照片，并允许拍摄机场迎接。</span></span></div>
-        <a class="btn" href="#plan-form" data-plan="Pilot offer (1 family free, ends 30 Nov)"><span data-en>Apply for the free spot</span><span data-zh>申请免费名额</span></a>
-      </div>
+      
 
       <p class="extras"><span data-en>Extra day S$40 · Groups of 5 or more: 30% surcharge on the selected package price · Plan within 48 hours +S$50</span><span data-zh>每加一天 S$40 · 5 人或以上：所选方案价格加收 30% · 48 小时内加急 +S$50</span></p>
       <p class="indep"><span data-en>Personalised trip planning. You book and pay attractions, restaurants and other providers directly. No commissions.</span><span data-zh>个性化行程规划。景点、餐厅和其他服务由你直接预订和付款。我们不收任何佣金。</span></p>
@@ -509,7 +506,7 @@ document.addEventListener('submit',function(ev){var f=ev.target,id=f&&f.id;if(id
         <label><span data-en>Departure date</span><span data-zh>离开日期</span><input name="leave" type="date"></label>
         <label><span data-en>Plan</span><span data-zh>方案</span>
           <select name="plan">
-            <option class="pilot-only" value="Pilot offer (1 family free, ends 30 Nov)" data-zh="试点优惠（1个家庭免费，11月30日截止）">Pilot offer (1 family free, ends 30 Nov)</option><option value="Itinerary Check (S$29)" data-zh="行程检查（S$29）">Itinerary Check (S$29)</option><option value="Plan (S$129)" data-zh="行程规划（S$129）">Plan (S$129)</option><option selected value="Plan + Welcome (S$269)" data-zh="规划 + 机场迎接（S$269）">Plan + Welcome (S$269)</option><option value="Plan + Welcome + Support (S$399)" data-zh="规划 + 迎接 + 全程支援（S$399）">Plan + Welcome + Support (S$399)</option><option value="Not sure yet" data-zh="还不确定">Not sure yet</option>
+            <option value="Itinerary Check (S$29)" data-zh="行程检查（S$29）">Itinerary Check (S$29)</option><option value="Plan (S$129)" data-zh="行程规划（S$129）">Plan (S$129)</option><option selected value="Plan + Welcome (S$269)" data-zh="规划 + 机场迎接（S$269）">Plan + Welcome (S$269)</option><option value="Plan + Welcome + Support (S$399)" data-zh="规划 + 迎接 + 全程支援（S$399）">Plan + Welcome + Support (S$399)</option><option value="Not sure yet" data-zh="还不确定">Not sure yet</option>
           </select></label>
         <label><span data-en>Daily budget per person (excluding hotel)</span><span data-zh>每人每日预算（不含住宿）</span>
           <select name="budget"><option value="Under S$80" data-zh="S$80 以下">Under S$80</option><option value="S$80 to S$150" data-zh="S$80 至 S$150">S$80 to S$150</option><option value="S$150 to S$300" data-zh="S$150 至 S$300">S$150 to S$300</option><option value="S$300+" data-zh="S$300 以上">S$300+</option></select></label>
@@ -615,8 +612,6 @@ document.addEventListener('submit',function(ev){var f=ev.target,id=f&&f.id;if(id
   var saved=null; try{saved=localStorage.getItem('pocketlocal-lang')}catch(e){}
   if(saved){set(saved)} else if((navigator.language||'').toLowerCase().indexOf('zh')===0){set('zh')}
   btn.addEventListener('click',function(){set(root.lang==='zh'?'en':'zh')});
-  // Pilot offer ends 30 Nov 2026 (Singapore time): hide it automatically after that.
-  if(Date.now()>=Date.parse('2026-12-01T00:00:00+08:00')){[].forEach.call(document.querySelectorAll('.pilot-only'),function(el){el.remove()})}
   var form=document.getElementById('tripform');
   // Plan buttons preselect the plan in the form.
   [].forEach.call(document.querySelectorAll('[data-plan]'),function(a){a.addEventListener('click',function(){var s=form.plan;for(var i=0;i<s.options.length;i++){if(s.options[i].value===a.dataset.plan){s.selectedIndex=i}}})});
