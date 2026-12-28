@@ -102,6 +102,9 @@
   /* review */
   .review{background:var(--wash);border-top:0}
   .review blockquote{max-width:880px;border-left:3px solid var(--gold);padding-left:36px}
+  .reviewgrid{display:grid;grid-template-columns:.75fr 1.25fr;gap:64px;align-items:center}
+  .review .chat img{width:100%;border:1px solid var(--rule);box-shadow:0 24px 50px -36px rgba(17,48,58,.45)}
+  .review .chat figcaption{font-size:13px;color:var(--muted);margin-top:10px}
   .review .q{font:400 clamp(26px,3vw,36px)/1.35 var(--serif);color:var(--ink)}
   html[lang="zh"] .review .q{font-family:"Noto Serif SC",serif;font-weight:500;line-height:1.7}
   .review .full{font-size:17px;color:var(--muted);max-width:44em;margin-top:28px}
@@ -244,7 +247,8 @@
 
   @media (max-width:960px){
     nav{display:none}
-    .hero-grid,.story-grid,.formwrap,.sechead{grid-template-columns:1fr;gap:36px}
+    .hero-grid,.story-grid,.formwrap,.sechead,.reviewgrid{grid-template-columns:1fr;gap:36px}
+    .review .chat{max-width:420px}
     .portrait{max-width:420px}
     .stops{grid-template-columns:1fr}
     .stops li{padding:0 0 28px 46px}
@@ -356,13 +360,13 @@ document.addEventListener('submit',function(ev){var f=ev.target,id=f&&f.id;if(id
   </div>
 
   <section class="review" id="reviews">
-    <div class="wrap">
+    <div class="wrap reviewgrid">
+      <figure class="chat"><img src="/img/pl/review-1-chat.jpg" alt="Her review as she sent it, name and photo hidden" width="720" height="658" loading="lazy"><figcaption><span data-en>Her messages as she sent them. Name and photo hidden with her OK.</span><span data-zh>她发来的原文截图，经同意已隐藏姓名和头像。</span></figcaption></figure>
       <blockquote>
         <p class="q"><span data-en>“We ran into a problem and couldn't check in. Kev used his own contacts to reach the manager and got it solved, or we'd have been wandering the streets of Singapore before dawn.”</span><span data-zh>“在新加坡遇到了无法入住的问题，也是 kev 用自己的人脉帮我们联系上了经理，成功解决，不然我们就要凌晨在新加坡街头流浪惹～”</span></p>
         <p class="full"><span data-en>“We found Kev on Xiaohongshu. His page was simple and clear, and he offered a free one-day plan, so we asked out of curiosity. He replied fast and kept in touch, even though he was travelling himself. If we come again, we'll choose Kev for advice again.” <span class="tr">Translated from Chinese.</span></span><span data-zh>“在小红书认识的，感觉主页内容非常简洁清晰，又可以免费咨询一天的行程，所以怀着好奇的心态咨询了！回复的很快，虽然他也是在旅途中，但是还是尽量友善而及时地与我保持联系！如果下次再来，我想我们会继续选择 kev 提供专业的建议❤️”</span></p>
         <footer>
           <span><b><span data-en>A couple from China</span><span data-zh>来自中国的情侣</span></b>, <span data-en>first trip to Singapore, December 2026, free one-day plan</span><span data-zh>第一次来新加坡，2026年12月，免费一日行程</span></span>
-          <a class="tlink" href="/img/pl/review-1.jpg" target="_blank" rel="noopener"><span data-en>See the original message</span><span data-zh>查看原始留言</span></a>
         </footer>
       </blockquote>
     </div>
@@ -616,6 +620,7 @@ document.addEventListener('submit',function(ev){var f=ev.target,id=f&&f.id;if(id
         <p class="lede"><span data-en>Something not here? <a class="tlink" href="https://wa.me/6582756686" target="_blank" rel="noopener">Ask me on WhatsApp</a></span><span data-zh>没有你想问的？<a class="tlink" href="https://wa.me/6582756686" target="_blank" rel="noopener">WhatsApp 问我</a></span></p>
       </div>
       <div class="faq">
+
 
 
         <details><summary><span data-en>Do you book hotels and tickets for me?</span><span data-zh>你会帮我订酒店和门票吗？</span></summary><p><span data-en>No. You stay in control: your plan includes links, and you book and pay directly, so you always get the official price and confirmations in your own name. Where I know of promo codes or discounts, I'll include them.</span><span data-zh>不会。由你自己掌控：行程里附有链接，你直接预订和付款，确保拿到官方价格，确认单也在你名下。如我知道有优惠码或折扣，会一并附上。</span></p></details>
