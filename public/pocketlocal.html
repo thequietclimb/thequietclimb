@@ -121,9 +121,12 @@
   .pilot b{font-size:18px}
   .extras{font-size:14px;color:var(--muted);margin-top:16px}
   .indep{font-size:15px;color:var(--muted);margin-top:6px}
-  /* reviews (hidden until real reviews exist) */
+  /* reviews (real reviews only) */
   .quote{font-size:16px}
   .quote .by{margin-top:12px;font-weight:600;font-size:14px;color:var(--muted)}
+  .reviewone{max-width:760px;margin:24px auto 0;font-size:17px;line-height:1.7}
+  .reviewone .tr{font-size:13px;color:var(--muted)}
+  .reviewone .orig{display:inline-block;margin-top:10px;font-size:14px;color:var(--accent)}
   /* free guides */
   .freebar{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:10px}
   .freecard{display:flex;gap:16px;align-items:center;text-decoration:none;border-radius:20px;padding:22px 24px;border:1px solid var(--line);background:#fff;transition:transform .15s}
@@ -446,15 +449,18 @@ document.addEventListener('submit',function(ev){var f=ev.target,id=f&&f.id;if(id
     </div>
   </section>
 
-  <!-- REVIEWS: hidden until there are real reviews. To show: remove the "hidden" attribute and fill in real quotes only. -->
-  <section id="reviews" hidden>
+  <!-- REVIEWS: real reviews only. -->
+  <section id="reviews">
     <div class="wrap">
       <div class="center">
         <div class="eyebrow"><span data-en>Reviews</span><span data-zh>评价</span></div>
         <h2><span data-en>What travellers say</span><span data-zh>旅客怎么说</span></h2>
       </div>
-      <div class="grid3">
-        <!-- <div class="box quote"><p>"Real quote here"</p><div class="by">Name, Country · Plan + Welcome</div></div> -->
+      <div class="box quote reviewone">
+        <p data-zh>“在小红书认识的，感觉主页内容非常简洁清晰，又可以免费咨询一天的行程，所以怀着好奇的心态咨询了！回复的很快，虽然他也是在旅途中，但是还是尽量友善而及时地与我保持联系！在新加坡遇到了无法入住的问题，也是 kev 用自己的人脉帮我们联系上了经理，成功解决，不然我们就要凌晨在新加坡街头流浪惹～如果下次再来，我想我们会继续选择 kev 提供专业的建议❤️”</p>
+        <p data-en>“We found Kev on Xiaohongshu. His page was simple and clear, and he offered a free one-day plan, so we asked out of curiosity! He replied fast and kept in touch, even though he was travelling himself. In Singapore we ran into a problem and couldn't check in. Kev used his own contacts to reach the manager and got it solved, or we'd have been wandering the streets of Singapore before dawn! If we come again, we'll choose Kev for advice again ❤️” <span class="tr">(translated from Chinese)</span></p>
+        <div class="by"><span data-en>Couple from China · first trip to Singapore, December 2026 · free one-day plan</span><span data-zh>来自中国的情侣 · 第一次来新加坡，2026年12月 · 免费一日行程</span></div>
+        <a class="orig" href="/img/pl/review-1.jpg" target="_blank" rel="noopener"><span data-en>See the original message (name hidden)</span><span data-zh>查看原始留言（已隐藏姓名）</span></a>
       </div>
     </div>
   </section>
