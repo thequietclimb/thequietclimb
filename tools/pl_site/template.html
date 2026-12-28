@@ -1,22 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Singapore Trip Planner | Pocket Local, planned by a local</title>
-<meta name="description" content="See Singapore beyond the usual tourist spots. A day-by-day plan built around your family by a Singaporean local: food, neighbourhoods, easy MRT routes and rain plans. English and Chinese.">
-<link rel="canonical" href="https://pocketlocalsg.com/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Pocket Local Singapore">
-<meta property="og:url" content="https://pocketlocalsg.com/">
-<meta property="og:image" content="https://pocketlocalsg.com/img/pl_share.jpg">
-<meta property="og:title" content="Pocket Local Singapore | See Singapore beyond the usual tourist spots">
-<meta property="og:description" content="A day-by-day plan built around you by a Singaporean local. Food, neighbourhoods, easy routes and rain plans. English & 中文.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#11303a">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+{{META}}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400&family=Schibsted+Grotesk:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Schibsted+Grotesk:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
     --paper:#ffffff; --ink:#11303a; --muted:#5a6b70; --rule:#d6e2df; --wash:#eef6f4;
@@ -24,7 +11,7 @@
     --te:#9d5b25; --dt:#005ec4;
     /* names used by the generated guides block */
     --surface:#fff; --line:var(--rule); --accent:var(--teal);
-    --serif:"Bodoni Moda","Noto Serif SC",Georgia,serif;
+    --serif:"Young Serif","Noto Serif SC",Georgia,serif;
     --sans:"Schibsted Grotesk","Noto Sans SC",system-ui,sans-serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -40,7 +27,7 @@
   html[lang="zh"] body{line-height:1.75}
   .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
 
-  h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--ink);letter-spacing:-.01em}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--ink);letter-spacing:-.01em}
   html[lang="zh"] h1,html[lang="zh"] h2,html[lang="zh"] h3{font-family:"Noto Serif SC",serif;font-weight:600;letter-spacing:.02em}
   h2{font-size:clamp(34px,4.4vw,52px);line-height:1.06}
   h3{font-size:24px;line-height:1.2}
@@ -61,7 +48,7 @@
   header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
   header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
   .mark{display:flex;align-items:baseline;gap:12px;text-decoration:none}
-  .mark b{font:500 26px/1 var(--serif);letter-spacing:-.01em}
+  .mark b{font:400 26px/1 var(--serif);letter-spacing:-.01em}
   .mark small{font:500 14px/1 "Noto Sans SC",sans-serif;color:var(--muted);letter-spacing:.08em}
   nav{display:flex;gap:30px}
   nav a{font-size:15px;font-weight:500;text-decoration:none;color:var(--muted)}
@@ -72,7 +59,7 @@
   /* hero */
   .hero{padding:72px 0 0}
   .hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:64px;align-items:end}
-  .hero h1{font-size:clamp(48px,6.4vw,92px);line-height:1;letter-spacing:-.025em}
+  .hero h1{font-size:clamp(44px,5.8vw,84px);line-height:1.04;letter-spacing:-.02em}
   html[lang="zh"] .hero h1{font-size:clamp(44px,6.2vw,84px);line-height:1.12;letter-spacing:.02em}
   .hero .sub{font-size:20px;max-width:30em;margin-top:30px;color:var(--ink)}
   .hero .acts{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px;align-items:center}
@@ -93,7 +80,7 @@
   .stops li:last-child::before{right:auto;width:16px}
   .stops li::after{content:"";position:absolute;top:4px;left:0;width:24px;height:24px;border-radius:50%;background:#fff;border:5px solid var(--c);box-sizing:border-box}
   .stops .t{font:600 15px/1 var(--sans);font-variant-numeric:tabular-nums;color:var(--ink)}
-  .stops .n{font:500 21px/1.2 var(--serif);margin:10px 0 6px}
+  .stops .n{font:400 19px/1.25 var(--serif);margin:10px 0 6px}
   html[lang="zh"] .stops .n{font-family:"Noto Serif SC",serif}
   .stops .d{font-size:15px;color:var(--muted);line-height:1.5}
   .stops .code{display:inline-block;font:700 12px/1 var(--sans);color:#fff;background:var(--c);padding:4px 6px;border-radius:3px;margin-top:10px;letter-spacing:.02em}
@@ -128,7 +115,7 @@
   .slot{display:grid;grid-template-columns:150px 1fr;gap:30px;padding:30px 36px;border-bottom:1px solid var(--rule);position:relative}
   .slot .when{font-weight:600}
   .slot .when small{display:block;font-weight:400;color:var(--muted);font-variant-numeric:tabular-nums;margin-top:2px}
-  .slot h4{font:500 22px/1.25 var(--serif);margin-bottom:8px}
+  .slot h4{font:400 22px/1.25 var(--serif);margin-bottom:8px}
   html[lang="zh"] .slot h4{font-family:"Noto Serif SC",serif}
   .slot p{color:var(--muted);max-width:40em}
   .slot .facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px;font-size:14px}
@@ -179,7 +166,7 @@
   .freecard{display:flex;gap:18px;align-items:center;text-decoration:none;padding:28px 28px 28px 0}
   .freecard+.freecard{border-left:1px solid var(--rule);padding-left:28px}
   .freecard .e{display:none}
-  .freecard b{display:block;font:500 22px/1.25 var(--serif)}
+  .freecard b{display:block;font:400 22px/1.25 var(--serif)}
   html[lang="zh"] .freecard b{font-family:"Noto Serif SC",serif}
   .freecard .s{display:block;color:var(--muted);font-size:15px;margin-top:6px}
   .freecard:hover b{color:var(--teal)}
@@ -231,7 +218,7 @@
   footer.site{background:var(--ink);color:#d9e6e4;padding:64px 0 120px;font-size:15px}
   footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px}
   footer.site b{color:#fff;display:block;margin-bottom:12px;font-weight:600}
-  footer.site .fm{font:500 30px/1 var(--serif);color:#fff;margin-bottom:14px}
+  footer.site .fm{font:400 30px/1 var(--serif);color:#fff;margin-bottom:14px}
   footer.site ul{list-style:none}
   footer.site li{padding:4px 0}
   footer.site a{text-decoration:none}
@@ -284,22 +271,7 @@
     .mbar .wa2 svg{width:26px;height:26px;fill:#fff}
   }
 </style>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Pocket Local Singapore","alternateName":"口袋本地通","description":"Personal day-by-day Singapore trip plans by a local, for visiting families and travellers. English and Chinese.","url":"https://pocketlocalsg.com/","image":"https://pocketlocalsg.com/img/pl_share.jpg","email":"pocketlocal.sg@gmail.com","telephone":"+6582756686","founder":{"@type":"Person","name":"Kevin Lu"},"areaServed":{"@type":"Country","name":"Singapore"},"availableLanguage":["English","Chinese"],"priceRange":"S$29–S$399","sameAs":["https://www.instagram.com/pocketlocal.sg/","https://www.facebook.com/pocketlocal.sg","https://www.tiktok.com/@pocketlocal.sg"]}
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Do you book hotels and tickets for me?","acceptedAnswer":{"@type":"Answer","text":"No. Your plan includes links and you book and pay directly, so you get the official price and confirmations in your own name."}},
-{"@type":"Question","name":"Is this a tour?","acceptedAnswer":{"@type":"Answer","text":"No. It's free-and-easy: you explore on your own with a plan made by a local, plus an airport welcome and WhatsApp support on selected plans."}},
-{"@type":"Question","name":"How long does it take to get my plan?","acceptedAnswer":{"@type":"Answer","text":"Usually 3 to 5 days after our planning call. Need it sooner? A 48-hour rush is +S$50. An Itinerary Check comes back within 24 hours."}},
-{"@type":"Question","name":"How do I pay?","acceptedAnswer":{"@type":"Answer","text":"The Itinerary Check is paid in full by PayPal or card. For plans, a 50% deposit starts the planning and the rest is paid before the final plan is sent, by PayPal or international bank transfer."}}
-]}
-</script>
-<!-- Meta Pixel --><script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2096718900979050');fbq('track','PageView');
-document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a');if(!a)return;var h=a.href||'';if(h.indexOf('paypal.com/ncp')>-1){fbq('track','InitiateCheckout',{value:29,currency:'SGD',content_name:'Itinerary Check'})}else if(h.indexOf('wa.me/')>-1){fbq('track','Contact')}},true);
-document.addEventListener('submit',function(ev){var id=ev.target&&ev.target.id;if(id==='tripform'||id==='checkform'){fbq('track','Lead',{content_name:id==='checkform'?'Itinerary Check details':'Trip enquiry'})}},true);
-document.addEventListener('submit',function(ev){var f=ev.target,id=f&&f.id;if(id!=='tripform'&&id!=='checkform')return;try{var d={access_key:'4b47fb4f-5d47-4676-988a-9ff9971ad18a',subject:(id==='checkform'?'PL lead: paid S$29 check details':'PL lead: trip enquiry')+' (website)',from_name:'Pocket Local website',page:location.href};var fd=new FormData(f);fd.forEach(function(v,k){if(typeof v==='string'&&v.trim())d[k]=d[k]?d[k]+', '+v:v});if(d.email)d.replyto=d.email;fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d),keepalive:true}).catch(function(){})}catch(e){}},true);</script><noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2096718900979050&ev=PageView&noscript=1"></noscript><!-- /Meta Pixel --><meta name="robots" content="noindex">
-</head>
+{{LD}}{{PIXEL}}{{ROBOTS}}</head>
 <body>
 
 <header>
@@ -545,25 +517,8 @@ document.addEventListener('submit',function(ev){var f=ev.target,id=f&&f.id;if(id
         <h2><span data-en>Start planning for free</span><span data-zh>先免费开始规划</span></h2>
         <p class="lede"><span data-en>Tips I share every week. Save them for your trip.</span><span data-zh>我每周分享的贴士，收藏起来旅行时用。</span></p>
       </div>
-<!--FREE--><div class="freebar"><a class="freecard teal" href="/free"><span class="e">🎁</span><span><b><span data-en>Free: 1 day in Singapore with kids</span><span data-zh>免费：带孩子玩新加坡一天</span></b><span class="s"><span data-en>A local's easy family day plan. Download the PDF.</span><span data-zh>本地人的轻松亲子一日游，免费下载 PDF。</span></span></span></a><!--/FREE-->
-<!--PLGUIDE--><a class="freecard pl-guide" href="https://payhip.com/b/8FAJw" data-zh-href="https://payhip.com/b/NXul5"><span class="e">🛡️</span><span><b><span data-en>Avoid Singapore Tourist Traps · S$9</span><span data-zh>《新加坡避坑指南》· 9新币</span></b><span class="s"><span data-en>10 real traps, a local's rules and a price cheat sheet.</span><span data-zh>10个真实的坑、本地人的规矩和价格速查表。</span></span></span></a></div><!--/PLGUIDE-->
-<!--GUIDES-->
-  <section id="guides">
-    <h2><span data-en>Local guides</span><span data-zh>本地攻略</span></h2>
-    <p class="lead"><span data-en>Free tips from our posts. Save them for your trip.</span><span data-zh>来自我们帖子的免费贴士，收藏起来旅行时用。</span></p>
-    <div class="ggrid"><a class="gcard" href="/guides/prawn-noodle-how-to-order"><img src="/guides/prawn-noodle-how-to-order/1.jpg" alt="How to order prawn noodle like a Singaporean" loading="lazy" width="1080" height="1350"><div class="gbody"><div class="gdate">9 Nov 2026</div><h3>How to order prawn noodle like a Singaporean</h3><p>Soup or dry, pick your noodle, and how a local orders it. Plus the free soup top-up most stalls give.</p><span class="gmore"><span data-en>Read the guide →</span><span data-zh>查看攻略 →</span></span></div></a><a class="gcard" href="/guides/rainy-day-mrt-malls"><img src="/guides/rainy-day-mrt-malls/1.jpg" alt="Rainy day cheat sheet: MRT stations with a mall right there" loading="lazy" width="1080" height="1350"><div class="gbody"><div class="gdate">6 Nov 2026</div><h3>Rainy day cheat sheet: MRT stations with a mall right there</h3><p>Rain conditions vary. Hop off at one of these stations, stay dry, grab a snack, then carry on when it clears.</p><span class="gmore"><span data-en>Read the guide →</span><span data-zh>查看攻略 →</span></span></div></a><a class="gcard" href="/guides/free-1-day-plan"><img src="/guides/free-1-day-plan/1.jpg" alt="Free: 1 day in Singapore with kids" loading="lazy" width="1080" height="1350"><div class="gbody"><div class="gdate">3 Nov 2026</div><h3>Free: 1 day in Singapore with kids</h3><p>Colourful Katong in the morning, a break from the heat, then satay and two free light shows at night.</p><span class="gmore"><span data-en>Read the guide →</span><span data-zh>查看攻略 →</span></span></div></a><a class="gcard" href="/guides/singapore-with-young-kids-5-things"><img src="/guides/singapore-with-young-kids-5-things/1.jpg" alt="Singapore with young kids: 5 things I wish someone told me" loading="lazy" width="1080" height="1350"><div class="gbody"><div class="gdate">3 Nov 2026</div><h3>Singapore with young kids: 5 things I wish someone told me</h3><p>From a local who took his two boys around the world. Save this for your trip.</p><span class="gmore"><span data-en>Read the guide →</span><span data-zh>查看攻略 →</span></span></div></a><a class="gcard" href="/guides/katong-joo-chiat"><img src="/guides/katong-joo-chiat/1.jpg" alt="Half a day in Katong &amp; Joo Chiat" loading="lazy" width="1080" height="1350"><div class="gbody"><div class="gdate">1 Nov 2026</div><h3>Half a day in Katong &amp; Joo Chiat</h3><p>Colourful shophouses, Katong laksa and nyonya kueh. A side of Singapore most tourists miss.</p><span class="gmore"><span data-en>Read the guide →</span><span data-zh>查看攻略 →</span></span></div></a><a class="gcard" href="/guides/where-locals-eat"><img src="/guides/where-locals-eat/1.jpg" alt="Where locals actually eat" loading="lazy" width="1080" height="1350"><div class="gbody"><div class="gdate">31 Oct 2026</div><h3>Where locals actually eat</h3><p>Skip the tourist food halls. Neighbourhood malls have big aircon food courts, right next to the MRT.</p><span class="gmore"><span data-en>Read the guide →</span><span data-zh>查看攻略 →</span></span></div></a><a class="gcard" href="/guides/marina-bay-evening"><img src="/guides/marina-bay-evening/1.jpg" alt="One easy evening in Marina Bay" loading="lazy" width="1080" height="1350"><div class="gbody"><div class="gdate">30 Oct 2026</div><h3>One easy evening in Marina Bay</h3><p>Satay at Lau Pa Sat, the blue line 1 stop to Bayfront, then two free light shows. Kid friendly, no rushing.</p><span class="gmore"><span data-en>Read the guide →</span><span data-zh>查看攻略 →</span></span></div></a><a class="gcard" href="/guides/meet-pocket-local"><img src="/guides/meet-pocket-local/1.jpg" alt="Meet Pocket Local, your local friend in Singapore" loading="lazy" width="1080" height="1350"><div class="gbody"><div class="gdate">28 Oct 2026</div><h3>Meet Pocket Local, your local friend in Singapore</h3><p>Who I am, why I started Pocket Local, and how I plan your Singapore trip.</p><span class="gmore"><span data-en>Read the guide →</span><span data-zh>查看攻略 →</span></span></div></a></div>
-    <div class="gfollow"><span data-en>New tips every week:</span><span data-zh>每周更新：</span> <a href="https://www.instagram.com/pocketlocal.sg/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@pocketlocal.sg" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.facebook.com/pocketlocal.sg" target="_blank" rel="noopener">Facebook</a></div>
-  </section>
-  <style>
-  #guides .ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;margin-top:22px}
-  #guides .gcard{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;transition:transform .15s}
-  #guides .gcard:hover{transform:translateY(-2px)}
-  #guides .gcard img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
-  #guides .gbody{padding:16px 18px 18px}#guides .gdate{font-size:13px;color:var(--muted)}
-  #guides .gcard h3{font-size:20px;margin:4px 0 6px}#guides .gcard p{font-size:15px;color:var(--muted);margin:0 0 10px}
-  #guides .gmore{font-weight:600;font-size:15px;color:var(--accent)}#guides .gfollow{margin-top:18px;font-size:15px;color:var(--muted)}#guides .gfollow a{font-weight:600;color:var(--ink)}
-  </style>
-<!--/GUIDES-->
+{{FREE}}
+{{GUIDES}}
     </div>
   </section>
 
@@ -617,18 +572,7 @@ document.addEventListener('submit',function(ev){var f=ev.target,id=f&&f.id;if(id
         <p class="lede"><span data-en>Something not here? <a class="tlink" href="https://wa.me/6582756686" target="_blank" rel="noopener">Ask me on WhatsApp</a></span><span data-zh>没有你想问的？<a class="tlink" href="https://wa.me/6582756686" target="_blank" rel="noopener">WhatsApp 问我</a></span></p>
       </div>
       <div class="faq">
-
-        <details><summary><span data-en>Do you book hotels and tickets for me?</span><span data-zh>你会帮我订酒店和门票吗？</span></summary><p><span data-en>No. You stay in control: your plan includes links, and you book and pay directly, so you always get the official price and confirmations in your own name. Where I know of promo codes or discounts, I'll include them.</span><span data-zh>不会。由你自己掌控：行程里附有链接，你直接预订和付款，确保拿到官方价格，确认单也在你名下。如我知道有优惠码或折扣，会一并附上。</span></p></details>
-        <details><summary><span data-en>Is this a tour?</span><span data-zh>这是旅行团吗？</span></summary><p><span data-en>No. It's free-and-easy: you explore on your own with a plan made by a local, plus an airport welcome and WhatsApp support on selected plans.</span><span data-zh>不是。这是自由行：你带着本地人做的行程自己探索，指定方案还包含机场迎接和 WhatsApp 支援。</span></p></details>
-        <details><summary><span data-en>What's in my plan?</span><span data-zh>行程里有什么？</span></summary><p><span data-en>A day-by-day itinerary with times, MRT and walking routes, map pins, food picks with what to order, booking links, rough costs, heat breaks and a rain plan for each day. English or 中文.</span><span data-zh>每日行程，包括时间、地铁和步行路线、地图定位、美食推荐和点餐建议、预订链接、大概费用、避暑时段，以及每天的雨天方案。中英文都可以。</span></p></details>
-        <details><summary><span data-en>How long does it take to get my plan?</span><span data-zh>多久能收到行程？</span></summary><p><span data-en>Usually 3 to 5 days after our planning call. Need it sooner? A 48-hour rush is +S$50. An Itinerary Check comes back within 24 hours.</span><span data-zh>通常在规划通话后 3 至 5 天内。需要更快？48 小时加急 +S$50。行程检查 24 小时内回复。</span></p></details>
-        <details><summary><span data-en>How far ahead should I book?</span><span data-zh>应该提前多久预约？</span></summary><p><span data-en>Two to four weeks before you fly is ideal, so there's time for the call, the plan and any changes. Flying sooner? Message me and I'll tell you honestly if I can fit it in.</span><span data-zh>最好在出发前 2 至 4 周，这样有时间通话、规划和修改。时间更紧？联系我，我会如实告诉你能不能安排。</span></p></details>
-        <details><summary><span data-en>Is it good for kids, grandparents or anyone who can't walk far?</span><span data-zh>适合小孩、长辈或不方便走远路的人吗？</span></summary><p><span data-en>Yes. Tell me in the form and I'll plan shorter walks, pram-friendly routes, lift access, rest stops and air-con breaks.</span><span data-zh>适合。在表格里告诉我，我会安排较短的步行、适合推车的路线、有电梯的出入口、休息点和冷气休息时段。</span></p></details>
-        <details><summary><span data-en>How does the airport welcome work?</span><span data-zh>机场迎接是怎样的？</span></summary><p><span data-en>On Plan + Welcome and above, I meet you at the Changi Airport arrival hall, hand you your printed trip folder and give you a 10-minute briefing on getting around. Send me your flight number and I'll track it.</span><span data-zh>"规划 + 机场迎接"及以上方案，我会在樟宜机场入境大厅接你，交给你纸本行程资料夹，并做 10 分钟出行简介。把航班号发给我，我会追踪航班。</span></p></details>
-        <details><summary><span data-en>What if it rains?</span><span data-zh>下雨怎么办？</span></summary><p><span data-en>Rain conditions vary. Every day in your plan includes nearby indoor alternatives, and on the Support plan you can message me to rework the day.</span><span data-zh>下雨情况不一定。行程每天都附有附近的室内备选；全程支援方案还可以随时联系我调整当天安排。</span></p></details>
-        <details><summary><span data-en>How do I pay?</span><span data-zh>如何付款？</span></summary><p><span data-en>The Itinerary Check is paid in full by PayPal or card. For plans, a 50% deposit starts the planning and the rest is paid before the final plan is sent, by PayPal or international bank transfer.</span><span data-zh>行程检查以 PayPal 或银行卡全额付款。行程方案先付 50% 订金开始规划，收到最终行程前付清余款，可用 PayPal 或国际银行转账。</span></p></details>
-        <details><summary><span data-en>What if I need to cancel?</span><span data-zh>如果需要取消怎么办？</span></summary><p><span data-en>Full refund before planning starts. Once I've started planning, the deposit isn't refundable, but you'll still receive the plan. Full details on the <a href="/refunds">cancellation and refund policy</a>.</span><span data-zh>开始规划前取消可全额退款。开始规划后订金不予退还，但你仍会收到行程。详情请看<a href="/refunds">取消及退款政策</a>。</span></p></details>
-        <details><summary><span data-en>Which languages do you speak?</span><span data-zh>你说哪些语言？</span></summary><p><span data-en>English and Mandarin. Your plan, calls and WhatsApp support can be in either.</span><span data-zh>英文和华语。行程、通话和 WhatsApp 支援都可以用任一语言。</span></p></details>
+{{FAQ}}
       </div>
     </div>
   </section>
@@ -679,27 +623,9 @@ document.addEventListener('submit',function(ev){var f=ev.target,id=f&&f.id;if(id
   </div>
 </footer>
 
-<a class="wa" href="https://wa.me/6582756686" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg></a>
-<div class="mbar"><a class="btn" href="#plan-form"><span data-en>Plan my trip</span><span data-zh>规划我的行程</span></a><a class="wa2" href="https://wa.me/6582756686" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg></a></div>
+<a class="wa" href="https://wa.me/6582756686" target="_blank" rel="noopener" aria-label="WhatsApp">{{WASVG}}</a>
+<div class="mbar"><a class="btn" href="#plan-form"><span data-en>Plan my trip</span><span data-zh>规划我的行程</span></a><a class="wa2" href="https://wa.me/6582756686" target="_blank" rel="noopener" aria-label="WhatsApp">{{WASVG}}</a></div>
 
-<script>
-(function(){
-  var root=document.documentElement, btn=document.getElementById('lang');
-  function set(l){root.lang=l; btn.textContent=l==='zh'?'English':'中文'; [].forEach.call(document.querySelectorAll('option[data-zh]'),function(o){if(!o.dataset.en)o.dataset.en=o.textContent;o.textContent=l==='zh'?o.dataset.zh:o.dataset.en}); try{localStorage.setItem('pocketlocal-lang',l)}catch(e){}}
-  var saved=null; try{saved=localStorage.getItem('pocketlocal-lang')}catch(e){}
-  if(saved){set(saved)} else if((navigator.language||'').toLowerCase().indexOf('zh')===0){set('zh')}
-  btn.addEventListener('click',function(){set(root.lang==='zh'?'en':'zh')});
-  var form=document.getElementById('tripform');
-  // Plan buttons preselect the plan in the form.
-  [].forEach.call(document.querySelectorAll('[data-plan]'),function(a){a.addEventListener('click',function(){var s=form.plan;for(var i=0;i<s.options.length;i++){if(s.options[i].value===a.dataset.plan){s.selectedIndex=i}}})});
-  form.addEventListener('submit',function(e){
-    e.preventDefault(); var f=e.target, v=function(n){return (f[n]&&f[n].value||'').trim()};
-    var loves=[].slice.call(f.querySelectorAll('input[name=love]:checked')).map(function(x){return x.value}).join(', ');
-    var msg=['Hi! I\'d like to plan a Singapore trip with Pocket Local.','','Name: '+v('name'),'Email: '+v('email'),'From: '+v('from'),'Dates: '+v('arrive')+' to '+v('leave'),'Travellers: '+v('who'),'Plan: '+v('plan'),'Daily budget: '+v('budget'),'Pace: '+v('pace'),'Language: '+v('language'),'Loves: '+loves,'Notes: '+v('notes')].join('\n');
-    window.open('https://wa.me/6582756686?text='+encodeURIComponent(msg),'_blank');
-  });
-})();
-</script>
-<script>(function(){var a=document.querySelector(".pl-guide");if(!a)return;var en=a.getAttribute("href");function f(){a.setAttribute("href",document.documentElement.lang==="zh"?a.dataset.zhHref:en)}f();new MutationObserver(f).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]})})();</script>
+{{SCRIPTS}}
 </body>
 </html>
